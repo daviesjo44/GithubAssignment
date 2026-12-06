@@ -27,3 +27,4 @@ This is a Python calculator that allows users to perform basic mathematical oper
 - Functions for mathematical operations
 
 ## Future Improvements
+In the future, I would like to add more mathematical operations and create a visual interface that makes the program look more like a traditional calculator.
