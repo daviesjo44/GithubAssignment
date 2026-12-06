@@ -1,24 +1,30 @@
-Python Interest Calculator
-Project Overview
+# Python Calculator
 
-This project is a Python program that calculates simple and compound interest using information entered by the user. I completed this project as part of my Applied Computing course. I chose this project because it demonstrates my understanding of functions, modules, loops, and input validation. I am proud of how I organized the program into separate files to make the code easier to understand and manage.
+## Project Overview
 
-Requirements
+This is a Python calculator that allows users to perform basic mathematical operations, including addition, subtraction, multiplication, and division. I completed this project as part of my Applied Computing coursework. I chose to share this project because it demonstrates my understanding of Python functions, user input, and conditional statements. I am proud of how I organized the code to make it easier to read and use.
+
+## Requirements
+
 - Python 3
-- A Python editor such as IDLE or Visual Studio Code
-How to Download and Run
-1. Click the green Code button at the top of the repository.
+- A Python editor, such as IDLE or Visual Studio Code
+
+## How to Download and Run
+
+1. Click the green Code button at the top of this repository.
 2. Select Download ZIP.
 3. Extract the ZIP file.
-4. Make sure both Python files are saved in the same folder.
-5. Open the main Python program using a Python editor.
-6. Run the program and follow the prompts on the screen.
-Project Features
-- Calculates simple and compound interest.
-- Accepts user input.
-- Uses separate functions for calculations.
-- Includes input validation.
-- Allows multiple calculations.
-Future Improvements
+4. Keep all Python files in the same folder.
+5. Open the main calculator program in your Python editor.
+6. Run the program and follow the instructions on the screen.
 
-In the future, I would like to add a graphical user interface that makes the program easier to use. I would also like to include a feature that compares simple and compound interest results side by side.
+## Project Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- User input
+- Functions for mathematical operations
+
+## Future Improvements
