@@ -11,12 +11,11 @@ This is a Python calculator that allows users to perform basic mathematical oper
 
 ## How to Download and Run
 
-1. Click the green Code button at the top of this repository.
+1. Click the green Code button at the top of the repository.
 2. Select Download ZIP.
-3. Extract the ZIP file.
-4. Keep all Python files in the same folder.
-5. Open the main calculator program in your Python editor.
-6. Run the program and follow the instructions on the screen.
+3. Extract the downloaded ZIP file.
+4. Open calculator.py using IDLE or Visual Studio Code.
+5. Run the program and follow the instructions on the screen.
 
 ## Project Features
 
